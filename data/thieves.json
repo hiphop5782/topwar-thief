@@ -1,6 +1,34 @@
 {
   "version" : 1,
-  "updatedAt" : "2026-11-29T10:55:57.915666Z",
-  "count" : 0,
-  "locations" : [ ]
+  "updatedAt" : "2026-11-29T11:05:59.579919Z",
+  "count" : 4,
+  "locations" : [ {
+    "serverId" : 3223,
+    "x" : 488,
+    "y" : 708,
+    "id" : 362741,
+    "pointType" : 133,
+    "foundAt" : "2026-11-29T11:06:14.424Z"
+  }, {
+    "serverId" : 4153,
+    "x" : 505,
+    "y" : 683,
+    "id" : 349949,
+    "pointType" : 133,
+    "foundAt" : "2026-11-29T11:04:31.254Z"
+  }, {
+    "serverId" : 4153,
+    "x" : 580,
+    "y" : 884,
+    "id" : 452899,
+    "pointType" : 133,
+    "foundAt" : "2026-11-29T11:04:53.952Z"
+  }, {
+    "serverId" : 3436,
+    "x" : 57,
+    "y" : 567,
+    "id" : 290333,
+    "pointType" : 133,
+    "foundAt" : "2026-11-29T11:05:22.326Z"
+  } ]
 }
