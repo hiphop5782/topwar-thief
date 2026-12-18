@@ -1,22 +1,8 @@
 {
   "version" : 1,
-  "updatedAt" : "2026-12-18T05:15:59.425232Z",
-  "count" : 4,
+  "updatedAt" : "2026-12-18T05:22:55.947808600Z",
+  "count" : 2,
   "locations" : [ {
-    "serverId" : 742,
-    "x" : 229,
-    "y" : 297,
-    "id" : 152179,
-    "pointType" : 133,
-    "foundAt" : "2026-12-18T05:01:13.603Z"
-  }, {
-    "serverId" : 742,
-    "x" : 635,
-    "y" : 415,
-    "id" : 212798,
-    "pointType" : 133,
-    "foundAt" : "2026-12-18T05:01:25.919Z"
-  }, {
     "serverId" : 808,
     "x" : 283,
     "y" : 133,
