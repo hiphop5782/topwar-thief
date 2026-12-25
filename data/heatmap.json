@@ -1,8 +1,8 @@
 {
   "version" : 1,
-  "updatedAt" : "2026-12-25T04:25:10.094441800Z",
-  "totalEvents" : 3933,
-  "coordinateCount" : 3918,
+  "updatedAt" : "2026-12-25T04:30:05.339664900Z",
+  "totalEvents" : 3936,
+  "coordinateCount" : 3921,
   "locations" : [ {
     "x" : 476,
     "y" : 780,
@@ -15674,6 +15674,18 @@
   }, {
     "x" : 65,
     "y" : 383,
+    "count" : 1
+  }, {
+    "x" : 576,
+    "y" : 806,
+    "count" : 1
+  }, {
+    "x" : 477,
+    "y" : 385,
+    "count" : 1
+  }, {
+    "x" : 385,
+    "y" : 757,
     "count" : 1
   } ]
 }
