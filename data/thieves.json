@@ -1,13 +1,6 @@
 {
   "version" : 1,
-  "updatedAt" : "2026-12-26T13:17:57.617728100Z",
-  "count" : 1,
-  "locations" : [ {
-    "serverId" : 4454,
-    "x" : 16,
-    "y" : 564,
-    "id" : 288777,
-    "pointType" : 133,
-    "foundAt" : "2026-12-26T13:04:53.718Z"
-  } ]
+  "updatedAt" : "2026-12-26T13:25:59.486169500Z",
+  "count" : 0,
+  "locations" : [ ]
 }
